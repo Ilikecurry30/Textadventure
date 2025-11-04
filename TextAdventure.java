@@ -82,7 +82,7 @@ public class TextAdventure
 
   private void enterZone2()
   {
-    console.setImage("forest.jpg");
+    console.setImage("Darkforest.jpg");
     System.out.println("You walk into the dark forest. You hear growling nearby.\nDo you fight or run?");
     String action = inScanner.nextLine();
 
